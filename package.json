@@ -1,0 +1,20 @@
+{
+  "name": "diemthi-hungyen-clone",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Clone of diemthi.hungyen.edu.vn score lookup, proxied to the real origin API with Supabase logging",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-session": "^1.18.1"
+  }
+}

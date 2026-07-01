@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tra cứu điểm thi tốt nghiệp THPT - Sở GD&ĐT Hưng Yên</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <h1>SỞ GIÁO DỤC VÀ ĐÀO TẠO HƯNG YÊN</h1>
+    <p>Trang thông tin kỳ thi tốt nghiệp THPT</p>
+  </header>
+
+  <main class="card">
+    <h2>Tra cứu điểm thi tốt nghiệp THPT</h2>
+    <p>Thí sinh nhập số báo danh và mã xác nhận vào các ô dưới đây</p>
+
+    <form id="lookup-form" novalidate>
+      <div class="field">
+        <label for="soBaoDanh">Số báo danh</label>
+        <input id="soBaoDanh" name="soBaoDanh" type="text" inputmode="numeric" autocomplete="off" required />
+      </div>
+
+      <div class="field captcha-field">
+        <label for="confirmCode">Mã xác nhận</label>
+        <input id="confirmCode" name="confirmCode" type="text" autocomplete="off" required />
+        <img id="captcha" src="" alt="Mã xác nhận" width="120" height="30" />
+        <button type="button" id="reloadCaptcha" title="Tải lại mã xác nhận">&#8635;</button>
+      </div>
+
+      <div class="field">
+        <button type="submit" id="submitBtn">Tra cứu</button>
+      </div>
+
+      <div id="result" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <footer class="bottom-bar">
+    <p>Clone giao diện tra cứu điểm thi — không phải trang chính thức</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
